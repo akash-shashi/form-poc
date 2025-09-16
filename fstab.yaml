@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+  url: "https://author-p93305-e1744907.adobeaemcloud.com/bin/franklin.delivery/akash-shashi/form-poc/main"
+  type: "markup"
+  suffix: ".html"
